@@ -1,0 +1,21 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.env/
+.venv/
+
+# Local model and media assets
+models/
+*.pt
+*.mp4
+*.jpg
+*.jpeg
+*.png
+
+# Generated outputs and training runs
+output/
+runs/
+
+# IDE files
+.vscode/
